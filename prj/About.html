@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <header>
+
+    <div class="container">
+      <div class="nav-menu">
+        <h1 class="logo"><span style='font-size:95px;'>&#9836;</span><br>Youssef music</h1>
+        <div class="bar">
+          <a href="file:///D:/visual%20codess/prj/Home.html ">Home</a>
+          <a href="file:///D:/visual%20codess/prj/About.html ">About</a> <a href=""></a><a href=""></a><a href=""></a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+
+  <style>
+    .about {
+      position: relative;
+      width: 100%;
+      min-height: 100Svh;
+      background-image: url("D:/descktop/asd1.jpeg");
+      background-size: cover;
+      background-position: top;
+      background-repeat: no-repeat;
+    }
+
+    .feedback-wrapper {
+      position: absolute;
+      top: 70%;
+      left: 40px;
+      transform: translateY(-50%);
+    }
+
+    .feedback-title {
+      font-size: 70px;
+      font-weight: bold;
+      color: white;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+      margin: 0 0 20px 0;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+
+    }
+
+    .feedback-title:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px;
+    }
+
+    .feedback-box {
+      width: 420px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 16px 18px;
+      min-height: 140px;
+      cursor: text;
+    }
+
+    .feedback-hint {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.4);
+      pointer-events: none;
+    }
+
+    .feedback-textarea {
+      width: 100%;
+      min-height: 120px;
+      border: none;
+      outline: none;
+      resize: none;
+      background: transparent;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #fff;
+      font-family: inherit;
+      box-sizing: border-box;
+    }
+
+    .feedback-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 10px;
+      width: 420px;
+    }
+
+    .feedback-submit {
+      padding: 9px 22px;
+      background: crimson;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    html {
+      font-size: 62.5%;
+      overflow-x: hidden;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: crimson;
+      list-style: none;
+      font-size: x-large;
+      text-decoration: none;
+    }
+
+    .bar a {
+      display: flexbox;
+      color: blue;
+      text-decoration: none;
+      padding: 20px 15px;
+      font-size: xx-large;
+    }
+
+    .boxes {
+
+      width: 420px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 16px 18px;
+      min-height: 140px;
+      text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+      position: absolute;
+      top: 30%;
+      right: 25%;
+    }
+
+    .songs {
+      position: absolute;
+      top: 20%;
+      right: 30%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 6px;
+
+
+    }
+
+    .songs:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px;
+    }
+
+    .songs22 {
+      position: absolute;
+      top: 60%;
+      right: 35%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+
+    }
+
+    .boxes22 {
+      width: 420px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 16px 18px;
+      min-height: 140px;
+      text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+      position: absolute;
+      top: 70%;
+      right: 25%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    }
+
+    .songs22:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (max-width: 768px) {
+      html {
+        font-size: 55%;
+      }
+
+      .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+
+      .about {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: auto;
+      }
+
+      .feedback-wrapper {
+        position: static;
+        transform: none;
+        margin-top: 20px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .feedback-title {
+        font-size: 4.5rem;
+        text-align: center;
+      }
+
+      .feedback-box
+      {
+        width: 90%;
+        max-width: 420px;
+      }
+
+      .feedback-actions 
+      {
+        justify-content: center;
+        width: 90%;
+        max-width: 420px;
+      }
+       .songs
+      {
+        position: static;
+        margin-top: 30px;
+        text-align: center;
+      }
+      
+      
+      .songs22 {
+        position: static;
+        margin-top: 30px;
+        text-align: center;
+      }
+
+      .boxes
+      {
+        position: static;
+        width: 90%;
+        max-width: 420px;
+        margin: 15px auto;
+      }
+      .boxes22 {
+        position: static;
+        width: 90%;
+        max-width: 420px;
+        margin: 15px auto;
+      }
+    }
+
+    @media (max-width: 500px) {
+      html {
+        font-size: 50%;
+      }
+
+      .bar a {
+        font-size: 1.6rem;
+        padding: 5px 8px;
+      }
+
+      .feedback-title {
+        font-size: 3.5rem;
+      }
+
+      .feedback-submit {
+        width: 100%;
+        padding: 12px;
+        font-size: 1.6rem;
+      }
+
+      .boxes h1
+      {
+         font-size: 1.4rem;
+      }
+      .boxes22 h1 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <script src="button.js" defer></script>
+  <section class="about">
+
+    <div class="songs">
+      <h4 class="feedback-title">Techno</h4>
+    </div>
+
+    <div class="boxes">
+
+      <h1> Techno is a form of electronic dance music (EDM) that emerged in Detroit during the mid-1980s,
+        characterized by a 4/4 kick drum, 120-140 BPM, and futuristic synthesized sounds</h1>
+    </div>
+
+    <div class="songs22">
+      <h4 class="feedback-title">jazz</h4>
+    </div>
+    <div class="boxes22">
+
+      <h1> It is characterized by a blend of European harmonic structures with African rhythmic traditions,
+        prioritizing individual expression, spontaneity, and interaction among musicians</h1>
+    </div>
+
+    <div class="feedback-wrapper">
+
+      <h1 class="feedback-title">reservation</h1>
+
+      <div class="feedback-box" onclick="this.querySelector('textarea').focus()">
+        <span id="hint" class="feedback-hint">Start typing your comment…</span>
+        <textarea name="comment" class="feedback-textarea"
+          oninput="document.getElementById('hint').style.display='none'">
+      </textarea>
+      </div>
+
+
+      <div class="feedback-actions">
+        <button name="submit" class="feedback-submit">Send us a message</button>
+      </div>
+
+    </div>
+
+
+
+  </section>
+
+</body>
+
+</html>
